@@ -45,5 +45,5 @@ JavaScript • TypeScript • Python • C#
 </p>
 
 <p align="center">
-<a href="https://github.com/bencso/bencso/blob/main/README.en.md">EN</a> • <a href="https://github.com/bencso/bencso/blob/main/README.de.md">DE</a>
+<a href="https://github.com/bencso/bencso/blob/main/README.en.md">EN</a>
 </p>
