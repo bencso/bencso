@@ -16,7 +16,7 @@ JavaScript • TypeScript • Python • C#
 <a href="https://github.com/bencso"><img width="450" height="100" title="Modiscan - Weboldal változásfigyelő" alt="Modiscan - Weboldal változásfigyelő" src="https://github.com/user-attachments/assets/d3a337a7-22ba-47b8-97f2-af22f5830f71"  /></a>
 
 **WizPX** - Fotós workflow eszköz\
-<a href="https://github.com/bencso/WizPX"><img width="450" height="100" title="WizPx - Fotós workflow eszköz" alt="WizPx - Fotós workflow eszköz" src="https://github.com/user-attachments/assets/4c23ca22-de20-44e3-9574-9859a66324c5" /></a>
+<a href="https://github.com/bencso/WizPX"><img width="450" height="100" title="WizPX - Fotós workflow eszköz" alt="WizPX - Fotós workflow eszköz" src="https://github.com/user-attachments/assets/4c23ca22-de20-44e3-9574-9859a66324c5" /></a>
 
 **Fridzsi** - Okos élelmiszer-nyilvántartó alkalmazás\
 <a href="https://github.com/bencso/fridzsi"><img width="450" height="100" title="Fridzsi - Okos élelmiszer-nyilvántartó alkalmazás" alt="Fridzsi - Okos élelmiszer-nyilvántartó alkalmazás" src="https://github.com/user-attachments/assets/4ef3a7d8-af7b-4931-b8fa-5a6df559db0e" /></a>
@@ -32,14 +32,14 @@ JavaScript • TypeScript • Python • C#
 
 
 **Streamer Chat overlay** - Streamer.bot websockethez\
-<a href="https://github.com/bencso/streamerbot-chat-overlays"><img width="450" height="100"  title="Streamer chat overlay - Streamer.bot websockethez" alt="Streamer chat overlay - Streamer.bot websockethez" src="https://github.com/user-attachments/assets/a99fce3e-7ef3-4fb2-9a7e-e854ee09a353" /></a>
+<a href="https://github.com/bencso/streamerbot-chat-overlays"><img width="450" height="100"  title="Streamer Chat overlay - Streamer.bot websockethez" alt="Streamer Chat overlay - Streamer.bot websockethez" src="https://github.com/user-attachments/assets/a99fce3e-7ef3-4fb2-9a7e-e854ee09a353" /></a>
 
 ---
 
 ### Eredmények
 
-**TOP 12** 𛰈 [Skills Junior 2024](https://worldskillshungary.hu/juniorskills/juniorskills-2024/webfejleszto)
-**TOP 3** 𛰈 [PenDroid](https://pendroid.uni-pannon.hu/verseny/a-versenyrol)
+**TOP 12** - [Skills Junior 2024](https://worldskillshungary.hu/juniorskills/juniorskills-2024/webfejleszto) \
+**TOP 3** - [PenDroid](https://pendroid.uni-pannon.hu/verseny/a-versenyrol) 
 
 ---
 
